@@ -21,6 +21,5 @@ Cloning an existing project (Web-Prgm)
 ![](https://github.com/PreethiMondem/Web-Prgm/blob/main/documentation/cloning%20repo.png)
 
 Project cloned to Local Repository
-
-https://github.com/PreethiMondem/Web-Prgm/blob/main/documentation/repo%20cloned.png
+![]( https://github.com/PreethiMondem/Web-Prgm/blob/main/documentation/repo%20cloned.png)
 
