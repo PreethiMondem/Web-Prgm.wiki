@@ -44,6 +44,11 @@ Installing WebStorm IDE
 ![](https://github.com/PreethiMondem/Web-Prgm/blob/main/documentation/installWebSto2.png)
 ![](https://github.com/PreethiMondem/Web-Prgm/blob/main/documentation/InstallWEBSTO3.png)
 
+IDE installed
+![](https://github.com/PreethiMondem/Web-Prgm/blob/main/documentation/IDE%20installed.png)
+
+
+
 
 
 
