@@ -47,7 +47,14 @@ Installing WebStorm IDE
 IDE installed
 ![](https://github.com/PreethiMondem/Web-Prgm/blob/main/documentation/IDE%20installed.png)
 
+Create Project
 
+![](https://github.com/PreethiMondem/Web-Prgm/blob/main/documentation/create%20new%20prjt.png)
+![](https://github.com/PreethiMondem/Web-Prgm/blob/main/documentation/prjt%20created.png)
+
+Create .html file
+![](https://github.com/PreethiMondem/Web-Prgm/blob/main/documentation/create%20html%20file.png)
+![](https://github.com/PreethiMondem/Web-Prgm/blob/main/documentation/html%20file%20created.png)
 
 
 
