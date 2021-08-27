@@ -56,6 +56,7 @@ Create .html file
 ![](https://github.com/PreethiMondem/Web-Prgm/blob/main/documentation/create%20html%20file.png)
 ![](https://github.com/PreethiMondem/Web-Prgm/blob/main/documentation/html%20file%20created.png)
 
-
+WEBSTORM-IDE Run index.html file
+![](https://github.com/PreethiMondem/Web-Prgm/blob/main/documentation/run%20html%20file.png)
 
 
