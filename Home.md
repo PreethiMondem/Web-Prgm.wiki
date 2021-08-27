@@ -35,4 +35,15 @@ Push file to cloud
 Check file on cloud
 ![](https://github.com/PreethiMondem/Web-Prgm/blob/main/documentation/check%20file.png)
 
+Create an account in WebStorm IDE using UMKC student Email ID
+![](https://github.com/PreethiMondem/Web-Prgm/blob/main/documentation/webstorm%201.png)
+![](https://github.com/PreethiMondem/Web-Prgm/blob/main/documentation/webstorm%202.png)
+
+Installing WebStorm IDE
+![](https://github.com/PreethiMondem/Web-Prgm/blob/main/documentation/installwebstorm1.png)
+![](https://github.com/PreethiMondem/Web-Prgm/blob/main/documentation/installWebSto2.png)
+![](https://github.com/PreethiMondem/Web-Prgm/blob/main/documentation/InstallWEBSTO3.png)
+
+
+
 
