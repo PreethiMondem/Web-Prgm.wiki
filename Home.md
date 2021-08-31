@@ -59,4 +59,50 @@ Create .html file
 WEBSTORM-IDE Run index.html file
 ![](https://github.com/PreethiMondem/Web-Prgm/blob/main/documentation/run%20html%20file.png)
 
+Source folder created 
+![](https://github.com/PreethiMondem/Web-Prgm/blob/main/documentation/src%20folder%20created-1.png)
 
+index file copied to source folder
+![](https://github.com/PreethiMondem/Web-Prgm/blob/main/documentation/index%20copied%20to%20src-2.png)
+
+commit the change
+![](https://github.com/PreethiMondem/Web-Prgm/blob/main/documentation/comit-3.png)
+
+push to cloud
+![](https://github.com/PreethiMondem/Web-Prgm/blob/main/documentation/push%20to%20cloud-4.png)
+
+check changes in cloud
+![](https://github.com/PreethiMondem/Web-Prgm/blob/main/documentation/check%20in%20cloud-5.png)
+
+create a branch
+![](https://github.com/PreethiMondem/Web-Prgm/blob/main/documentation/branch%20created-6.png)
+
+made changes in main code(index.html)
+![](https://github.com/PreethiMondem/Web-Prgm/blob/main/documentation/made%20changes%20in%20main%20code-7.png)
+
+commit change
+![](https://github.com/PreethiMondem/Web-Prgm/blob/main/documentation/comit%20change-8.png)
+
+creating a pull request
+![](https://github.com/PreethiMondem/Web-Prgm/blob/main/documentation/creating%20a%20pull%20req-9.png)
+![](https://github.com/PreethiMondem/Web-Prgm/blob/main/documentation/pull%20req%20-10.png)
+merging
+![](https://github.com/PreethiMondem/Web-Prgm/blob/main/documentation/merge-11.png)
+
+Confirm merge
+![](https://github.com/PreethiMondem/Web-Prgm/blob/main/documentation/confrim%20merge-12.png)
+
+merged
+![](https://github.com/PreethiMondem/Web-Prgm/blob/main/documentation/merged-13.png)
+
+Creating an issue
+![](https://github.com/PreethiMondem/Web-Prgm/blob/main/documentation/creating%20issue-14.png)
+
+Issue created
+![](https://github.com/PreethiMondem/Web-Prgm/blob/main/documentation/issue%20created-15.png)
+
+forking a repository
+![](https://github.com/PreethiMondem/Web-Prgm/blob/main/documentation/forking-16.png)
+
+Forked
+![](https://github.com/PreethiMondem/Web-Prgm/blob/main/documentation/forked-17.png)
